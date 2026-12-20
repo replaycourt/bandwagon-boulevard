@@ -32,7 +32,7 @@ THE SOFTWARE.
 
 ## Fonts
 
-- **Fredoka** (variable, latin and latin-ext subsets) — SIL Open Font License 1.1 — https://github.com/hafontia-zz/Fredoka
+- **Fredoka** (variable, latin and latin-ext subsets) — SIL Open Font License 1.1 — https://fonts.google.com/specimen/Fredoka (source: https://github.com/hafontia/Fredoka-One)
 - **Manrope** (variable, latin and latin-ext subsets) — SIL Open Font License 1.1 — https://github.com/sharanda/manrope
 
 The full license texts are in `OFL-Fredoka.txt` and `OFL-Manrope.txt` next to this file.

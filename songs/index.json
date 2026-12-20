@@ -1,0 +1,126 @@
+{
+ "format": 1,
+ "songs": [
+  {
+   "id": "first-parade",
+   "title": "First Parade",
+   "style": "marching-band tutorial",
+   "bpm": 100,
+   "key": "C major",
+   "durationSec": 75.025,
+   "order": 0,
+   "tutorial": true,
+   "source": "elevenmusic",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "polka-promenade",
+   "title": "Polka Promenade",
+   "style": "brass-band polka",
+   "bpm": 124,
+   "key": "Bb major",
+   "durationSec": 124.335,
+   "order": 1,
+   "source": "placeholder",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "lemonade-ska",
+   "title": "Lemonade Ska",
+   "style": "ska",
+   "bpm": 126,
+   "key": "D major",
+   "durationSec": 133.931,
+   "order": 2,
+   "source": "elevenmusic",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "confetti-carnaval",
+   "title": "Confetti Carnaval",
+   "style": "samba batucada",
+   "bpm": 104,
+   "key": "D major",
+   "durationSec": 135.133,
+   "order": 3,
+   "source": "elevenmusic",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "window-shopping",
+   "title": "Window Shopping",
+   "style": "city pop",
+   "bpm": 112,
+   "key": "F major",
+   "durationSec": 135.054,
+   "order": 4,
+   "source": "elevenmusic",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "market-day",
+   "title": "Market Day",
+   "style": "highlife",
+   "bpm": 118,
+   "key": "D major",
+   "durationSec": 135.002,
+   "order": 5,
+   "source": "elevenmusic",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "toybox-funk",
+   "title": "Toybox Funk",
+   "style": "chiptune funk",
+   "bpm": 122,
+   "key": "E major",
+   "durationSec": 134.203,
+   "order": 6,
+   "source": "placeholder",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  },
+  {
+   "id": "grand-parade",
+   "title": "Grand Parade",
+   "style": "finale medley",
+   "bpm": 124,
+   "key": "Bb major",
+   "durationSec": 129.257,
+   "order": 7,
+   "source": "placeholder",
+   "difficulties": [
+    "stroll",
+    "march",
+    "strut"
+   ]
+  }
+ ]
+}

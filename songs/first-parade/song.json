@@ -1,0 +1,226 @@
+{
+ "format": 1,
+ "id": "first-parade",
+ "title": "First Parade",
+ "style": "marching-band tutorial",
+ "source": "elevenmusic",
+ "credit": "Made with ElevenMusic",
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "key": "C major",
+ "tonic": 0,
+ "durationSec": 75.025,
+ "tempo": [
+  {
+   "beat": 0,
+   "time": 1.195446,
+   "bpm": 100.001
+  }
+ ],
+ "sections": [
+  {
+   "name": "Drum cadence",
+   "kind": "intro",
+   "bar": 0,
+   "bars": 4
+  },
+  {
+   "name": "Verse",
+   "kind": "verse",
+   "bar": 4,
+   "bars": 8
+  },
+  {
+   "name": "Chorus",
+   "kind": "chorus",
+   "bar": 12,
+   "bars": 8
+  },
+  {
+   "name": "Big chorus",
+   "kind": "chorus",
+   "bar": 20,
+   "bars": 8
+  },
+  {
+   "name": "Ta-da",
+   "kind": "outro",
+   "bar": 28,
+   "bars": 2
+  }
+ ],
+ "stems": {
+  "drums": {
+   "file": "drums.ogg",
+   "alt": "drums.m4a",
+   "gainDb": 0
+  },
+  "bass": {
+   "file": "bass.ogg",
+   "alt": "bass.m4a",
+   "gainDb": 0
+  },
+  "keys": {
+   "file": "keys.ogg",
+   "alt": "keys.m4a",
+   "gainDb": 0
+  },
+  "lead": {
+   "file": "lead.ogg",
+   "alt": "lead.m4a",
+   "gainDb": 0
+  }
+ },
+ "charts": {
+  "stroll": "chart-stroll.json",
+  "march": "chart-march.json",
+  "strut": "chart-strut.json"
+ },
+ "activity": {
+  "drums": [
+   1,
+   1,
+   1,
+   1,
+   0.85,
+   0.9,
+   0.88,
+   0.88,
+   0.85,
+   0.91,
+   0.81,
+   0.91,
+   0.88,
+   0.89,
+   0.84,
+   0.9,
+   0.83,
+   0.89,
+   0.85,
+   0.86,
+   0.87,
+   0.91,
+   0.84,
+   0.87,
+   0.86,
+   0.88,
+   0.83,
+   0.91,
+   0.85,
+   0.33
+  ],
+  "bass": [
+   0,
+   0,
+   0,
+   0,
+   0.88,
+   0.98,
+   0.95,
+   0.86,
+   0.87,
+   0.93,
+   1,
+   0.84,
+   0.88,
+   0.99,
+   0.93,
+   0.86,
+   0.88,
+   0.94,
+   1,
+   0.84,
+   0.87,
+   0.97,
+   0.97,
+   0.85,
+   0.85,
+   0.92,
+   1,
+   0.83,
+   0.8,
+   0.42
+  ],
+  "keys": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0.78,
+   0.6,
+   0.81,
+   1,
+   0.96,
+   0.76,
+   0.78,
+   0.88,
+   0.79,
+   0.79,
+   0.76,
+   0.81,
+   0.78,
+   0.66,
+   0.77,
+   0.7,
+   0.68,
+   0.71,
+   0.85,
+   1,
+   0.69,
+   0.63,
+   0.83,
+   0.83,
+   0.16
+  ],
+  "lead": [
+   0,
+   0,
+   0,
+   0,
+   0.91,
+   1,
+   0.95,
+   0.87,
+   0.88,
+   1,
+   0.96,
+   0.88,
+   0.82,
+   1,
+   0.91,
+   0.79,
+   0.83,
+   0.95,
+   0.91,
+   0.83,
+   0.79,
+   0.99,
+   0.88,
+   0.82,
+   0.82,
+   1,
+   0.88,
+   0.86,
+   0.8,
+   0.41
+  ]
+ },
+ "bars": 30,
+ "previewBar": 12,
+ "preview": "preview.ogg",
+ "previewAlt": "preview.m4a",
+ "order": 0,
+ "tutorial": true,
+ "parts": {
+  "drums": "drum kit, marching beat",
+  "bass": "electric bass guitar",
+  "keys": "acoustic guitar",
+  "lead": "grand piano"
+ },
+ "pipeline": {
+  "stemsFrom": "ElevenMusic stem split",
+  "chartsFrom": "Basic Pitch (bass, keys, lead) + onset detector (drums)",
+  "generatedAt": "2026-12-19T10:05:58.658Z"
+ }
+}

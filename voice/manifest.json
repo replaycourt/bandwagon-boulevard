@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "credit": "Voices: Kokoro TTS (Apache-2.0), rendered offline",
+  "lines": {
+    "welcome": {
+      "file": "welcome.ogg",
+      "alt": "welcome.m4a",
+      "text": "Welcome to Bandwagon Boulevard!",
+      "speaker": "announcer",
+      "durationSec": 1.976
+    },
+    "tut-notes": {
+      "file": "tut-notes.ogg",
+      "alt": "tut-notes.m4a",
+      "text": "Hit the notes as they reach the wagon!",
+      "speaker": "announcer",
+      "durationSec": 1.972
+    },
+    "tut-phrase": {
+      "file": "tut-phrase.ogg",
+      "alt": "tut-phrase.m4a",
+      "text": "Play a whole phrase to bring a musician aboard!",
+      "speaker": "announcer",
+      "durationSec": 2.486
+    },
+    "tut-hop": {
+      "file": "tut-hop.ogg",
+      "alt": "tut-hop.m4a",
+      "text": "Hop lanes to grab the next part!",
+      "speaker": "announcer",
+      "durationSec": 1.881
+    },
+    "capture-drums": {
+      "file": "capture-drums.ogg",
+      "alt": "capture-drums.m4a",
+      "text": "The drums are in, let's march!",
+      "speaker": "thump",
+      "durationSec": 2.267
+    },
+    "capture-drums-2": {
+      "file": "capture-drums-2.ogg",
+      "alt": "capture-drums-2.m4a",
+      "text": "Hold on to your hats, here comes the beat!",
+      "speaker": "thump",
+      "durationSec": 2.692
+    },
+    "capture-bass": {
+      "file": "capture-bass.ogg",
+      "alt": "capture-bass.m4a",
+      "text": "Big bass on board, here we go!",
+      "speaker": "oompa",
+      "durationSec": 1.782
+    },
+    "capture-bass-2": {
+      "file": "capture-bass-2.ogg",
+      "alt": "capture-bass-2.m4a",
+      "text": "Nice and bouncy, the low notes are rolling!",
+      "speaker": "oompa",
+      "durationSec": 2.361
+    },
+    "capture-keys": {
+      "file": "capture-keys.ogg",
+      "alt": "capture-keys.m4a",
+      "text": "Pip on guitar, let's strum along!",
+      "speaker": "pip",
+      "durationSec": 2.122
+    },
+    "capture-keys-2": {
+      "file": "capture-keys-2.ogg",
+      "alt": "capture-keys-2.m4a",
+      "text": "Tiny mouse, big tunes, here I go!",
+      "speaker": "pip",
+      "durationSec": 2.252
+    },
+    "capture-lead": {
+      "file": "capture-lead.ogg",
+      "alt": "capture-lead.m4a",
+      "text": "Here comes the tune, everybody!",
+      "speaker": "vivi",
+      "durationSec": 1.611
+    },
+    "capture-lead-2": {
+      "file": "capture-lead-2.ogg",
+      "alt": "capture-lead-2.m4a",
+      "text": "Here comes my melody, let's light up the street!",
+      "speaker": "vivi",
+      "durationSec": 2.287
+    },
+    "tutti": {
+      "file": "tutti.ogg",
+      "alt": "tutti.m4a",
+      "text": "Everyone together, the whole band is playing!",
+      "speaker": "announcer",
+      "durationSec": 2.296
+    },
+    "tutti-2": {
+      "file": "tutti-2.ogg",
+      "alt": "tutti-2.m4a",
+      "text": "Everybody's playing, listen to that sound!",
+      "speaker": "announcer",
+      "durationSec": 2.307
+    },
+    "result-great": {
+      "file": "result-great.ogg",
+      "alt": "result-great.m4a",
+      "text": "What a parade! The whole town is dancing!",
+      "speaker": "announcer",
+      "durationSec": 2.267
+    },
+    "result-good": {
+      "file": "result-good.ogg",
+      "alt": "result-good.m4a",
+      "text": "Lovely playing, the street is waking up!",
+      "speaker": "announcer",
+      "durationSec": 2.182
+    },
+    "result-retry": {
+      "file": "result-retry.ogg",
+      "alt": "result-retry.m4a",
+      "text": "Let's go round the block one more time!",
+      "speaker": "announcer",
+      "durationSec": 1.937
+    }
+  }
+}

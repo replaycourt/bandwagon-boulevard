@@ -1,4 +1,4 @@
-import{A as e,D as t,F as n,I as r,M as i,P as a,V as o,_ as s,a as c,d as l,f as u,i as d,k as f,n as p,p as m,q as h,y as g}from"./main-XxLYRUcz.js";var _=(e,t,n,r,i,a,o=``)=>`
+import{A as e,D as t,F as n,I as r,M as i,P as a,V as o,_ as s,a as c,d as l,f as u,i as d,k as f,n as p,p as m,q as h,y as g}from"./main-DSVMd16Q.js";var _=(e,t,n,r,i,a,o=``)=>`
   <div class="srow" data-key="${e}">
     <label class="sr-l" for="bb-s-${e}"><span class="sr-ic">${n}</span><span class="sr-t">${t}${o?`<small>${o}</small>`:``}</span></label>
     <div class="sr-c"><input id="bb-s-${e}" class="range" type="range" min="${r}" max="${i}" step="${a}" data-nav data-key="${e}"><output class="sr-v num"></output></div>
@@ -14,7 +14,7 @@ import{A as e,D as t,F as n,I as r,M as i,P as a,V as o,_ as s,a as c,d as l,f a
   <div class="srow" data-key="${e}">
     <span class="sr-l" id="bb-sl-${e}"><span class="sr-ic">${n}</span><span class="sr-t">${t}<small>${r}</small></span></span>
     <div class="sr-c"><button class="tgl" type="button" role="switch" data-nav data-key="${e}" aria-labelledby="bb-sl-${e}"><i></i><span class="tg-on">On</span><span class="tg-off">Off</span></button></div>
-  </div>`,b=[{id:`sound`,label:`Sound`,icon:s.speaker},{id:`timing`,label:`Timing`,icon:s.metronome},{id:`play`,label:`Play`,icon:s.keyboard},{id:`comfort`,label:`Display`,icon:s.eye},{id:`progress`,label:`Progress`,icon:s.flag}],x=e=>`id="bb-sgrp-${e}" data-tab="${e}" role="tabpanel" aria-labelledby="bb-stab-${e}"`,S=[{v:`auto`,label:`Auto`,note:`Steps down if frames run slow`},{v:`high`,label:`High`,note:`Depth of field, bloom, shadows`},{v:`low`,label:`Low`,note:`For older laptops`}],C=e=>e.closest(`.seg`)?.dataset.seg??`keyLayout`;function w(w){let E=i(`section`,`scr scr-settings`);E.setAttribute(`aria-label`,`Settings`),E.innerHTML=`
+  </div>`,b=[{id:`sound`,label:`Sound`,icon:s.speaker},{id:`timing`,label:`Timing`,icon:s.metronome},{id:`play`,label:`Play`,icon:s.keyboard},{id:`comfort`,label:`Display`,icon:s.eye},{id:`progress`,label:`Progress`,icon:s.flag}],x=e=>`id="bb-sgrp-${e}" data-tab="${e}" role="tabpanel" aria-labelledby="bb-stab-${e}"`,S=[{v:`auto`,label:`Auto`,note:`Steps down if frames run slow`},{v:`high`,label:`High`,note:`Depth of field, bloom, shadows`},{v:`medium`,label:`Medium`,note:`Lighter effects and shadows`},{v:`low`,label:`Low`,note:`For older laptops`}],C=e=>e.closest(`.seg`)?.dataset.seg??`keyLayout`;function w(w){let E=i(`section`,`scr scr-settings`);E.setAttribute(`aria-label`,`Settings`),E.innerHTML=`
     <header class="scr-head">${p()}${c(`Settings`)}<span class="sh-spacer"></span></header>
     <div class="set-panel sign">
       <div class="set-tabs" role="tablist" aria-label="Settings sections">${b.map(e=>`<button class="stab" role="tab" type="button" id="bb-stab-${e.id}" data-tab="${e.id}" aria-controls="bb-sgrp-${e.id}" aria-selected="false" tabindex="-1">${e.icon}<span>${e.label}</span></button>`).join(``)}</div>

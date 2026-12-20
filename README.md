@@ -18,3 +18,4 @@ browser: no sign-in, no ads, no tracking; best scores and settings stay in your 
 - Charts: Spotify Basic Pitch (open source) and our own onset detector.
 - Voice call-outs: Kokoro (Apache-2.0).
 - Built with three.js (MIT) and Vite. Fonts under the SIL Open Font License.
+- Licence texts of the bundled software and fonts: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [OFL-Fredoka.txt](OFL-Fredoka.txt), [OFL-Manrope.txt](OFL-Manrope.txt).

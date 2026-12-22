@@ -19,9 +19,9 @@
     "tut-phrase": {
       "file": "tut-phrase.ogg",
       "alt": "tut-phrase.m4a",
-      "text": "Play a whole phrase to bring a musician aboard!",
+      "text": "Keep playing cleanly to bring a musician aboard!",
       "speaker": "announcer",
-      "durationSec": 2.486
+      "durationSec": 2.616
     },
     "tut-hop": {
       "file": "tut-hop.ogg",

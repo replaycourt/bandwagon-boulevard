@@ -43,4 +43,4 @@ The full license texts are in `OFL-Fredoka.txt` and `OFL-Manrope.txt` next to th
 
 ## Music
 
-- Songs made with **ElevenMusic** (https://elevenmusic.io); two songs still use an in-house placeholder synth.
+- Songs made with **ElevenMusic** (https://elevenmusic.io).

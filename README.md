@@ -14,7 +14,7 @@ browser: no sign-in, no ads, no tracking; best scores and settings stay in your 
 ## Credits
 
 - Directed by a person; built with Claude Code agents.
-- Music: Made with ElevenMusic (two songs still use our placeholder synth until their new takes are in).
+- Music: Made with ElevenMusic; the Grand Parade finale is a medley of the songs.
 - Charts: Spotify Basic Pitch (open source) and our own onset detector.
 - Voice call-outs: Kokoro (Apache-2.0).
 - Built with three.js (MIT) and Vite. Fonts under the SIL Open Font License.

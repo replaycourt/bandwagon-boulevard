@@ -1,4 +1,4 @@
-import{A as e,D as t,F as n,I as r,M as i,P as a,V as o,_ as s,a as c,d as l,f as u,i as d,k as f,n as p,p as m,q as h,y as g}from"./main-BKUSawK8.js";var _=(e,t,n,r,i,a,o=``)=>`
+import{A as e,D as t,F as n,I as r,M as i,P as a,V as o,_ as s,a as c,d as l,f as u,i as d,k as f,n as p,p as m,q as h,y as g}from"./main-Drk_m-0v.js";var _=(e,t,n,r,i,a,o=``)=>`
   <div class="srow" data-key="${e}">
     <label class="sr-l" for="bb-s-${e}"><span class="sr-ic">${n}</span><span class="sr-t">${t}${o?`<small>${o}</small>`:``}</span></label>
     <div class="sr-c"><input id="bb-s-${e}" class="range" type="range" min="${r}" max="${i}" step="${a}" data-nav data-key="${e}"><output class="sr-v num"></output></div>
